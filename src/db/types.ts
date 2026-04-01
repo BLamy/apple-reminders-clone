@@ -1,5 +1,7 @@
 import type { InferSelectModel, InferInsertModel } from 'drizzle-orm';
-import type { todos } from './schema';
+import type { reminderLists, reminders } from './schema';
 
-export type Todo = InferSelectModel<typeof todos>;
-export type NewTodo = InferInsertModel<typeof todos>;
+export type ReminderList = InferSelectModel<typeof reminderLists>;
+export type NewReminderList = InferInsertModel<typeof reminderLists>;
+export type Reminder = InferSelectModel<typeof reminders>;
+export type NewReminder = InferInsertModel<typeof reminders>;

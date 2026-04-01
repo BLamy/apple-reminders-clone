@@ -6,7 +6,7 @@
  * needing a direct PGlite connection.
  */
 
-export type { Todo, NewTodo } from './types';
+export type { ReminderList, NewReminderList, Reminder, NewReminder } from './types';
 
 export async function dbQuery<T = Record<string, unknown>>(
   sql: string,
