@@ -1,0 +1,11 @@
+{
+  "tests": [
+    {
+      "id": "test-seed-todo-crud",
+      "name": "todo-crud",
+      "specPath": "/project/tests/e2e/todo-crud.spec.ts",
+      "createdAt": "2026-03-16T00:00:00.000Z",
+      "status": "pending"
+    }
+  ]
+}
